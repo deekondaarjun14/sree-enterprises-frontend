@@ -1,0 +1,43 @@
+.enquiry{
+    padding: 60px 20px;
+    text-align: center;
+    min-height: 100vh;
+    background-color: #f8f8f8;
+}
+.enquiry h2{
+    font-size: 32px;
+    color: #222;
+}
+.enquiry>p{
+    color: #666;
+    margin-bottom: 30px;
+}
+.enquiry-form{
+    max-width: 500px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    text-align: left;
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+}
+.enquiry-form input,
+.enquiry-form textarea{
+    padding: 13px;
+    border: 13px;
+    border-radius: 6px;
+    font-size: 16px;
+}
+.enquiry-form textarea{
+    height: 100px;
+}
+.enquiry-form button{
+    padding: 14px;
+    background-color: #222;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}

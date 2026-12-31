@@ -1,0 +1,98 @@
+.admin-dashboard {
+    padding: 40px;
+    min-height: 100vh;
+    background-color: #f5f6fa;
+}
+
+.admin-dashboard h1 {
+    color: #222;
+    margin-bottom: 10px;
+}
+
+.admin-dashboard p {
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.admin-dashboard h2 {
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.admin-dashboard table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.admin-dashboard th {
+    background-color: #222;
+    color: white;
+    padding: 16px;
+    text-align: left;
+    font-size: 14px;
+}
+
+.admin-dashboard td {
+    padding: 16px;
+    color: #444;
+    border-bottom: 1px solid #eee;
+    font-size: 14px;
+}
+
+.admin-dashboard tbody tr:hover {
+    background-color: #f5f7fa;
+}
+
+.admin-dashboard tbody tr:last-child td {
+    border-bottom: none;
+}
+
+@media (max-width: 768px) {
+    .admin-dashboard {
+        padding: 20px;
+    }
+
+    .admin-dashboard table {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+}
+
+.delete-btn {
+    background-color: #dc3545;
+    color: white;
+    border: none;
+    padding: 9px 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+.delete-btn:hover {
+    background-color: #b02a37;
+}
+.admin-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.logout-btn {
+    background-color: #dc3545;
+    color: white;
+    border: none;
+    padding: 10px 22px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.logout-btn:hover {
+    background-color: #b02a37;
+}

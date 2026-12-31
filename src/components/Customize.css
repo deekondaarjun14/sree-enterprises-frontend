@@ -1,0 +1,43 @@
+.customize{
+    padding: 60px;
+    text-align: center;
+    background-color: #f8f8f8;
+}
+.customize h2{
+    font-size: 32px;
+    color: #222;
+}
+.customize>p{
+    color: #666;
+    margin-bottom: 35px;
+}
+.customize-content{
+    max-width: 600px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.customize-content input,
+.customize-content select,
+.customize-content textarea{
+    padding: 14px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+}
+.customize-content textarea{
+    height: 100px;
+    resize: vertical;
+}
+.customize-content button{
+    padding: 14px;
+    background-color: #222;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+.customize-content button:hover{
+    background-color: #c49a52;
+}
